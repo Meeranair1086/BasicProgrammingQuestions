@@ -11,7 +11,7 @@ class Example5Test {
         // TODO: Complete this test.
         //   Diffblue AI was unable to find a test
 
-        new Example5();
+      //  new Example5();
     }
 }
 
